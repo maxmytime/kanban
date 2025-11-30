@@ -1,2 +1,23 @@
-h1
-    font-size: 40px
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap')
+
+:root
+    --bs-font-sans-serif: "Ubuntu", sans-serif
+    // --bs-box-shadow: 0 0 1.5rem rgba(0, 0, 0, 0.2)
+    --bs-black: #000
+
+
+
+#app
+    min-height: 100vh
+
+.shadow
+    &:hover
+        box-shadow: 0 1rem 3rem rgba(#000, .175)
+
+.board
+    overflow-x: scroll
+
+
+.board-column
+    min-width: 300px
+    height: 100vh
